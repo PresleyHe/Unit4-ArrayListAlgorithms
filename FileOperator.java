@@ -18,11 +18,11 @@ public class FileOperator
             myFile = new File(fileName);
             fileReader = new Scanner(myFile);
             while(fileReader.hasNextLine()){
-                list.add(fileReader.nextLine());
+            list.add(fileReader.nextLine());
             }
     } catch(Exception e){
         System.out.println(e.getMessage());
-        
+
     }
         return list;
     }

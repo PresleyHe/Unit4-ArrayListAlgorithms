@@ -44,7 +44,18 @@ public class SocialMedia{
     }
     public static void main(String[] args) {
         SocialMedia s1 = new SocialMedia("sample1.txt");
-        System.out.println(s1.postsWithLength(25));
+        SocialMedia s2 = new SocialMedia("sample2.txt");
+        // Test with sample1.txt (programming posts)
+        System.out.println("=== TESTING SAMPLE1.TXT ===");
+        System.out.println(s1.postsWithLength(70));
+        // Test postsWithLength 50  then 70 
+        // / Test postsWithHashtag Java
+        
+        // Test with sample1.txt (programming posts)
+        System.out.println("=== TESTING SAMPLE2.TXT ===");
+        System.out.println(s2.postsWithLength(80));
+    // Test postsWithLength 80 
+    // / Test postsWithHashtag Marvel/ Test postsWithHashtag EndgameHype
     }
 
 }

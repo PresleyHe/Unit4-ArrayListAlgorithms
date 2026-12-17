@@ -48,12 +48,14 @@ public class SocialMedia{
         // Test with sample1.txt (programming posts)
         System.out.println("=== TESTING SAMPLE1.TXT ===");
         System.out.println(s1.postsWithLength(70));
+        System.out.println(s1.postsWithHashtag("#Java"));
         // Test postsWithLength 50  then 70 
         // / Test postsWithHashtag Java
         
         // Test with sample1.txt (programming posts)
         System.out.println("=== TESTING SAMPLE2.TXT ===");
         System.out.println(s2.postsWithLength(80));
+        System.out.println(s2.postsWithHashtag("#EndgameHype"));
     // Test postsWithLength 80 
     // / Test postsWithHashtag Marvel/ Test postsWithHashtag EndgameHype
     }
